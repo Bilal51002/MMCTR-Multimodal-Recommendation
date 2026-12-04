@@ -1,0 +1,16 @@
+﻿torch
+fuxictr==2.3.10
+numpy
+pandas
+polars
+pyarrow
+scikit-learn
+matplotlib
+seaborn
+tqdm
+pyyaml
+h5py
+modelscope
+jupyter
+
+pytest

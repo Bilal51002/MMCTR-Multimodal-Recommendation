@@ -1,0 +1,42 @@
+﻿# Datasets
+/data/
+dataset/
+datasets/
+*.parquet
+
+# Models and archives
+*.zip
+*.model
+*.pt
+*.pth
+*.pkl
+checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+kaggle.json
+credentials.json
+
+# Logs
+*.log
+
+# Intermediate notebooks
+scripts/*.ipynb
+
+# Unverified Colab versions
+MMCTR_Complete_Google_Colab.ipynb
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/

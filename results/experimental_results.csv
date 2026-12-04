@@ -1,0 +1,8 @@
+﻿Experiment,Fusion,CTR_Model,AUC,LogLoss
+EXP00,Official PCA,DIN,0.764704,0.425368
+EXP01,MLP Fusion,DIN,0.763989,0.426023
+EXP02,Gated Fusion,DIN,0.762968,0.426565
+EXP03,Attention Fusion,DIN,0.763844,0.426100
+EXP04,Contrastive Fusion,DIN,0.763182,0.426201
+EXP05,Official PCA,Transformer-DIN,0.773346,0.419935
+EXP06,Learned Fusion,Transformer-DIN,0.772766,0.420196
