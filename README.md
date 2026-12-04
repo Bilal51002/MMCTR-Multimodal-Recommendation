@@ -208,10 +208,3 @@ in this repository.
 ## Author
 
 **Bilal KHALLABI**
-
-Master Big Data and Intelligent Systems (BDSI)
-
-Faculty of Sciences Dhar El Mehraz, Sidi Mohamed Ben Abdellah University,
-Fez, Morocco.
-
-Academic project — Multimodal Recommendation and Deep Learning.
